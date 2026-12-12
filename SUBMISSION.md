@@ -18,7 +18,7 @@ co-signature. Working end-to-end on testnet today; honest roadmap in README
 (Freighter/passkey signing, claimable-balance refunds, stablecoin path
 payments, optional Soroban round enforcement).
 
-**Repo:** <public GitHub URL after push>
+**Repo:** https://github.com/azkamahvin88/stellar-hacks-full-orbit
 **Live/demo:** `npm install && npm run demo` (testnet, ~2 min) or `npm start`
 for the web UI + /api/verify audit endpoint.
 
