@@ -1,0 +1,76 @@
+{
+  "circleId": "arisan-mxkkz3um",
+  "network": "testnet",
+  "escrow": "GCAJNYVATDG2F4YVRPXACNGWIY67D4DA5FQHENS4QEGRH72P6ZOKNKR6",
+  "members": [
+    "GAG7IDW3YHIBPLEMIG6XJVMLR3PCV4PBZJ5OQTMO6TILYYNEJLPL5W5D",
+    "GBQ3MXQNHW3TDSFWNCYFP2DSJCDDSF7JI2EJEKXVNS6Z6XT62KMOMQJK",
+    "GC2QNGHATTNF2BKLIP55NUS6BO7AY3I2JX3656HRNVUZVRXDJ7GNMOGF",
+    "GBIQUHMS6BU3BUAJAKIJW4R24XIE6FSH66MT3FMTRGDJOAOIXU77RBE7"
+  ],
+  "contributionXlm": "5.0000000",
+  "txs": {
+    "escrowSetup": {
+      "hash": "d2023e478622e94651bf4fabf095338891cedb5c3bf445aab17dc7704f8c6132",
+      "ledger": 6213274
+    },
+    "contributions": [
+      {
+        "member": "GAG7IDW3YHIBPLEMIG6XJVMLR3PCV4PBZJ5OQTMO6TILYYNEJLPL5W5D",
+        "hash": "1797ebc5b73d8785ebfbdde2d7a6c33a3dbe2749ce8a0a46081cc70904a4fd78",
+        "ledger": 6213275
+      },
+      {
+        "member": "GBQ3MXQNHW3TDSFWNCYFP2DSJCDDSF7JI2EJEKXVNS6Z6XT62KMOMQJK",
+        "hash": "3f1a49c6d05a4ec6b64a5b1a7f8a05358e2a18e4d85c53a7fe6b349bfe8a5a98",
+        "ledger": 6213276
+      },
+      {
+        "member": "GC2QNGHATTNF2BKLIP55NUS6BO7AY3I2JX3656HRNVUZVRXDJ7GNMOGF",
+        "hash": "6f56bc237c07d77e342097207412bf9a7801e783ad0cca6439e40afc8f42a4a7",
+        "ledger": 6213277
+      },
+      {
+        "member": "GBIQUHMS6BU3BUAJAKIJW4R24XIE6FSH66MT3FMTRGDJOAOIXU77RBE7",
+        "hash": "79d71724e6fa8f824eaa4a3890c01f661d88f3318c6fc0d6e13774b458b50514",
+        "ledger": 6213278
+      }
+    ],
+    "payout": {
+      "hash": "d4ede047c703f84767728ad804bd5a7d2d11d4fb442bc8a20560227ce1da2fd9",
+      "ledger": 6213280
+    }
+  },
+  "contributionStatus": [
+    {
+      "member": "GAG7IDW3YHIBPLEMIG6XJVMLR3PCV4PBZJ5OQTMO6TILYYNEJLPL5W5D",
+      "paidXlm": "5.0000000",
+      "complete": true
+    },
+    {
+      "member": "GBQ3MXQNHW3TDSFWNCYFP2DSJCDDSF7JI2EJEKXVNS6Z6XT62KMOMQJK",
+      "paidXlm": "5.0000000",
+      "complete": true
+    },
+    {
+      "member": "GC2QNGHATTNF2BKLIP55NUS6BO7AY3I2JX3656HRNVUZVRXDJ7GNMOGF",
+      "paidXlm": "5.0000000",
+      "complete": true
+    },
+    {
+      "member": "GBIQUHMS6BU3BUAJAKIJW4R24XIE6FSH66MT3FMTRGDJOAOIXU77RBE7",
+      "paidXlm": "5.0000000",
+      "complete": true
+    }
+  ],
+  "draw": {
+    "ledgerSequence": 6213279,
+    "ledgerHash": "50ea83029f992ce604c9026133c2313c20d4d6c431b55cb4eb33fe4a8f4573b8",
+    "seed": "arisan-mxkkz3um:1:50ea83029f992ce604c9026133c2313c20d4d6c431b55cb4eb33fe4a8f4573b8",
+    "digest": "8061fa3712b1f3a1c81b93783622ee09e9ff3710a3bbc139a022d511f057b7a9",
+    "index": 1,
+    "winner": "GBQ3MXQNHW3TDSFWNCYFP2DSJCDDSF7JI2EJEKXVNS6Z6XT62KMOMQJK"
+  },
+  "potXlm": "20.0000000",
+  "winnerBalanceXlm": "10014.9999900"
+}

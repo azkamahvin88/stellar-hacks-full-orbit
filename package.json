@@ -1,0 +1,21 @@
+{
+  "name": "orbitarisan",
+  "version": "0.1.0",
+  "description": "Verifiable group savings circles (arisan) on Stellar: multisig escrow, public contributions, ledger-hash draw",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "demo": "node src/demo.js",
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.3.0"
+  },
+  "type": "module"
+}

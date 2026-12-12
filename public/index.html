@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OrbitArisan — verifiable savings circles on Stellar</title>
+<style>body{font-family:system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#14213d}
+code{background:#eef2ff;padding:.1em .35em;border-radius:4px;word-break:break-all}pre{background:#0b1020;color:#d6e4ff;padding:1rem;border-radius:8px;overflow:auto}
+.card{border:1px solid #dbe2f1;border-radius:12px;padding:1rem 1.2rem;margin:1rem 0}h1{margin-bottom:.2rem}.sub{color:#5a6b8c}</style></head>
+<body>
+<h1>🪐 OrbitArisan</h1>
+<p class="sub">Verifiable group savings circles (<em>arisan</em>) on Stellar — multisig escrow, public contributions, and a draw nobody can rig.</p>
+<div class="card"><h2>How it works</h2><ol>
+<li>A circle escrow account is set up as <strong>2-of-N multisig</strong> (escrow key + member signers) — no single party can drain the pot.</li>
+<li>Members contribute XLM with the circle memo; anyone can verify who paid from Horizon.</li>
+<li>The winner is drawn from a <strong>future Stellar ledger hash</strong>: <code>sha256(circleId:round:ledgerHash) mod members</code>. Recompute it yourself at <code>/api/verify</code>.</li>
+<li>Payout needs the escrow signature <strong>plus a member co-signature</strong>.</li></ol></div>
+<div class="card"><h2>Latest testnet demo</h2><pre id="report">loading…</pre></div>
+<script>fetch('/api/report').then(r=>r.json()).then(j=>document.getElementById('report').textContent=JSON.stringify(j,null,2))
+.catch(e=>document.getElementById('report').textContent=String(e));</script>
+</body></html>
